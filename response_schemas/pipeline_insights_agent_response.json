@@ -1,0 +1,74 @@
+{
+  "agent_name": "Pipeline Insights Agent",
+  "agent_id": "699d8b4bb4b231da1d17df1e",
+  "description": "Analyzes hiring pipeline data and generates funnel analytics, identifies bottlenecks, time-to-hire metrics, and actionable recommendations",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "funnel_analytics": [
+      {
+        "stage": "string",
+        "count": "number",
+        "conversion_rate": "number",
+        "avg_days_in_stage": "number"
+      }
+    ],
+    "bottlenecks": [
+      {
+        "stage": "string",
+        "issue": "string",
+        "impact": "string"
+      }
+    ],
+    "time_to_hire": {
+      "average_days": "number",
+      "median_days": "number",
+      "fastest_days": "number",
+      "slowest_days": "number"
+    },
+    "pipeline_health_score": "number",
+    "health_justification": "string",
+    "recommendations": [
+      {
+        "title": "string",
+        "description": "string",
+        "priority": "string"
+      }
+    ],
+    "summary": "string"
+  },
+  "example_response": {
+    "funnel_analytics": [
+      {
+        "stage": "sample string",
+        "count": 0,
+        "conversion_rate": 0,
+        "avg_days_in_stage": 0
+      }
+    ],
+    "bottlenecks": [
+      {
+        "stage": "sample string",
+        "issue": "sample string",
+        "impact": "sample string"
+      }
+    ],
+    "time_to_hire": {
+      "average_days": 0,
+      "median_days": 0,
+      "fastest_days": 0,
+      "slowest_days": 0
+    },
+    "pipeline_health_score": 0,
+    "health_justification": "sample string",
+    "recommendations": [
+      {
+        "title": "sample string",
+        "description": "sample string",
+        "priority": "sample string"
+      }
+    ],
+    "summary": "sample string"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "agent_name": "Candidate Matching Agent",
+  "agent_id": "699d8b49e072a8ecab79ae59",
+  "description": "Semantically ranks a list of sourced candidates against the job description and role requirements, producing a scored ranking with match rationale",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "ranked_candidates": [
+      {
+        "name": "string",
+        "match_score": "number",
+        "recommendation": "string",
+        "rationale": "string",
+        "strengths": [
+          "string"
+        ],
+        "gaps": [
+          "string"
+        ]
+      }
+    ],
+    "pool_summary": "string",
+    "average_score": "number"
+  },
+  "example_response": {
+    "ranked_candidates": [
+      {
+        "name": "sample string",
+        "match_score": 0,
+        "recommendation": "sample string",
+        "rationale": "sample string",
+        "strengths": [
+          "sample string"
+        ],
+        "gaps": [
+          "sample string"
+        ]
+      }
+    ],
+    "pool_summary": "sample string",
+    "average_score": 0
+  }
+}

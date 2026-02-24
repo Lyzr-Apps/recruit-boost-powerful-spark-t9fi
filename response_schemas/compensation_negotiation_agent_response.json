@@ -1,0 +1,64 @@
+{
+  "agent_name": "Compensation Negotiation Agent",
+  "agent_id": "699d8b4b74b4f373173a4c22",
+  "description": "Researches market compensation benchmarks, analyzes candidate expectations, and generates negotiation strategies with recommended offer ranges",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "recommended_offer": {
+      "base_salary_min": "number",
+      "base_salary_mid": "number",
+      "base_salary_max": "number",
+      "bonus_percentage": "number",
+      "total_comp_estimate": "number",
+      "equity_recommendation": "string"
+    },
+    "market_benchmark": {
+      "percentile_25": "number",
+      "percentile_50": "number",
+      "percentile_75": "number",
+      "data_sources": [
+        "string"
+      ]
+    },
+    "negotiation_talking_points": [
+      "string"
+    ],
+    "risk_assessment": {
+      "risk_level": "string",
+      "mitigation_strategies": [
+        "string"
+      ]
+    },
+    "summary": "string"
+  },
+  "example_response": {
+    "recommended_offer": {
+      "base_salary_min": 0,
+      "base_salary_mid": 0,
+      "base_salary_max": 0,
+      "bonus_percentage": 0,
+      "total_comp_estimate": 0,
+      "equity_recommendation": "sample string"
+    },
+    "market_benchmark": {
+      "percentile_25": 0,
+      "percentile_50": 0,
+      "percentile_75": 0,
+      "data_sources": [
+        "sample string"
+      ]
+    },
+    "negotiation_talking_points": [
+      "sample string"
+    ],
+    "risk_assessment": {
+      "risk_level": "sample string",
+      "mitigation_strategies": [
+        "sample string"
+      ]
+    },
+    "summary": "sample string"
+  }
+}

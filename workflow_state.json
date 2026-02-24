@@ -1,0 +1,32 @@
+{
+  "agents": {
+    "candidate_sourcing_agent": {
+      "agent_id": "699d8b49e072a8ecab79ae57",
+      "name": "Candidate Sourcing Agent"
+    },
+    "candidate_matching_agent": {
+      "agent_id": "699d8b49e072a8ecab79ae59",
+      "name": "Candidate Matching Agent"
+    },
+    "candidate_evaluation_agent": {
+      "agent_id": "699d8b4950b4c733eb376ff1",
+      "name": "Candidate Evaluation Agent"
+    },
+    "interview_scheduler_agent": {
+      "agent_id": "699d8b5ce072a8ecab79ae69",
+      "name": "Interview Scheduler Agent"
+    },
+    "interview_analysis_agent": {
+      "agent_id": "699d8b4ab4b231da1d17df1c",
+      "name": "Interview Analysis Agent"
+    },
+    "compensation_negotiation_agent": {
+      "agent_id": "699d8b4b74b4f373173a4c22",
+      "name": "Compensation Negotiation Agent"
+    },
+    "pipeline_insights_agent": {
+      "agent_id": "699d8b4bb4b231da1d17df1e",
+      "name": "Pipeline Insights Agent"
+    }
+  }
+}
